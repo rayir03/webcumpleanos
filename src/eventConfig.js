@@ -8,7 +8,7 @@ export const event = {
   dateLabel: "Viernes, 18 de diciembre de 2026",
   timeLabel: "9:00 p. m.",
   venue: "Hacienda “La Esperanza”",
-  address: "Escribe aquí la dirección del evento",
+  address: "120 Tidwell Rd, Houston, TX 77022",
   mapUrl: "https://maps.app.goo.gl/4mKb1PJ21MjuaR849",
   dressCode: "Elegante y colorido",
   message:
