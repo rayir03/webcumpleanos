@@ -147,7 +147,7 @@ function App() {
         </div>
       </section>
 
-      <footer>Hecho por Raymel ✦ @rayir03 {new Date(event.dateISO).getFullYear()}</footer>
+      <footer>Hecho por Raymel ✦ {new Date(event.dateISO).getFullYear()}</footer>
 
       {selectedPhoto && (
         <div className="lightbox" role="dialog" aria-modal="true" aria-label="Fotografía ampliada" onClick={() => setSelectedPhoto(null)}>
